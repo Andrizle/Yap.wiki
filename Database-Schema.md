@@ -2,4 +2,5 @@ Welcome to the Yap wiki!
 
 
 
-![Untitled](https://github.com/Andrizle/Yap/assets/142128377/845e9f16-cf91-4d98-a4b9-5f45e4b6cb05)
+
+![Untitled (1)](https://github.com/Andrizle/Yap/assets/142128377/6048c6fd-1fad-4d28-9f5d-c23976e3bd4f)
