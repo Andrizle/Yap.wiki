@@ -1,4 +1,5 @@
 Welcome to the Yap wiki!
 
 
-[Yap_Schema.pdf](https://github.com/Andrizle/Yap/files/14101380/Yap_Schema.pdf)
+
+![Screenshot 2024-01-30 082813](https://github.com/Andrizle/Yap/assets/142128377/91bdbeb3-2256-4e18-a9d8-f4676205a987)
