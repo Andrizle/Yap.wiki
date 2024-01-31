@@ -15,3 +15,5 @@
 * Users should be able to view all images on an associated business.
 * Users should be able to add an image to either their business or a business they have visited.
 * Users should be able to remove their images from a business.
+# 5. Bonus: Google Maps API
+* Users should be able to see business locations on google maps.
