@@ -17,3 +17,7 @@
 * Users should be able to remove their images from a business.
 # 5. Bonus: Google Maps API
 * Users should be able to see business locations on google maps.
+#6. Menus 
+* Users should be able to see a Menu of items/services they have available from their business
+* Users should be able to add items/services to businesses that they own
+* Users should be able to remove items/services from their businesses
